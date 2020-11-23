@@ -1,5 +1,5 @@
 
-# VSCode Guide for Using Top-level Await in Typescript
+# Table of Contents
 
 * [What is Top-level `await`](#what-is-top-level-await)
 * [Setting Up the VSCode Environment](#setting-up-the-vscode-environment)
